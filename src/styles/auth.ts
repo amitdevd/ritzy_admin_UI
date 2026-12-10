@@ -1,8 +1,11 @@
-/** Styles for app/(auth)/_layout.tsx */
+/** Styles: Login, OTP, password screens */
 import { StyleSheet } from 'react-native';
 import { colors } from '@/theme';
 
-export const styles = StyleSheet.create({
+/* ---- app/(auth)/_layout.tsx ---- */
+export const authLayout = StyleSheet.create({
+  home: { position: 'absolute', top: 20, left: 24, flexDirection: 'row', alignItems: 'center', gap: 6, padding: 6, zIndex: 2 },
+  homeText: { color: colors.brand, fontWeight: '700', fontSize: 13 },
   hero: { flex: 1, padding: 56, justifyContent: 'center', overflow: 'hidden' },
   orb1: { position: 'absolute', width: 420, height: 420, borderRadius: 210, backgroundColor: colors.glow, top: -120, right: -100 },
   orb2: {
@@ -43,4 +46,26 @@ export const styles = StyleSheet.create({
   authLayoutScroll: { flex: 1, backgroundColor: colors.bg },
   authLayoutImage2: { width: 200, height: 84, marginBottom: 20 },
   authLayoutBlock2: { width: '100%', alignItems: 'center' },
+});
+
+/* ---- app/(auth)/create-password.tsx ---- */
+export const createPassword = StyleSheet.create({
+  createPasswordText: { color: colors.danger, fontSize: 12 },
+});
+
+/* ---- app/(auth)/login.tsx ---- */
+export const login = StyleSheet.create({
+  loginBlock: { alignItems: 'flex-end', marginTop: -6 },
+  loginMuted: { textAlign: 'center', color: colors.textSubtle, fontSize: 12 },
+});
+
+/* ---- app/(auth)/otp.tsx ---- */
+export const otp = StyleSheet.create({
+  otpRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  otpMuted: { color: colors.textMuted },
+});
+
+/* ---- app/(auth)/password.tsx ---- */
+export const password = StyleSheet.create({
+  adminPasswordBlock: { alignItems: 'flex-end', marginTop: -6 },
 });

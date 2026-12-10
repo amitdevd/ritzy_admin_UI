@@ -1,14 +1,15 @@
 import React from 'react';
-import { Image, ScrollView, Text, View, useWindowDimensions } from 'react-native';
-import { Slot } from 'expo-router';
+import { Image, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { Slot, useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { colors, gradients } from '@/theme';
 import { FadeIn, Float } from '@/components/ui/motion';
-import { styles as s } from '@/styles/auth/_layout.styles';
+import { authLayout as s } from '@/styles/auth';
 
 /** Split-screen auth shell: magenta→ink gradient hero with the brand logo, form card on the right. */
 export default function AuthLayout() {
+  const router = useRouter();
   const { width } = useWindowDimensions();
   const wide = width >= 900;
   return (
@@ -20,7 +21,7 @@ export default function AuthLayout() {
           <View style={s.logoCard}>
             <Image source={require('../../../assets/brand/logo.png')} style={s.authLayoutImage} resizeMode="contain" accessibilityLabel="Andy Dev Design" />
           </View>
-          <Text style={s.heroTitle}>Ritzy Admin Console</Text>
+          <Text style={s.heroTitle}>Admin Console</Text>
           <Text style={s.heroSub}>Drivers, chauffeurs, bike taxis, bookings, payouts and safety. One control room.</Text>
           <View style={s.authLayoutBlock}>
             {[
@@ -39,6 +40,10 @@ export default function AuthLayout() {
         </LinearGradient>
       )}
       <ScrollView style={s.authLayoutScroll} contentContainerStyle={s.formSide}>
+        <Pressable onPress={() => router.push('/')} style={s.home} accessibilityLabel="Back to website">
+          <Ionicons name="arrow-back" size={15} color={colors.brand} />
+          <Text style={s.homeText}>Back to website</Text>
+        </Pressable>
         {!wide && <Image source={require('../../../assets/brand/logo.png')} style={s.authLayoutImage2} resizeMode="contain" />}
         <FadeIn from="up" offset={24} duration={500} style={s.authLayoutBlock2}>
           <Slot />

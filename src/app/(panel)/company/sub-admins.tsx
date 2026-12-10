@@ -6,7 +6,7 @@ import {
 } from '@/components/ui';
 import { subAdmins } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/company/sub-admins.styles';
+import { subAdmins as styles } from '@/styles/company';
 
 type S = (typeof subAdmins)[number];
 const MODULES = ['User Management', 'Ride Management', 'Notification & SOS', 'Finance Management', 'Company Management'];

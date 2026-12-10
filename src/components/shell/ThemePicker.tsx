@@ -1,9 +1,9 @@
 import React from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { THEMES, applyTheme, colors, currentThemeId } from '@/theme';
-import { styles as s } from '@/styles/components/shell/ThemePicker.styles';
+import { themePicker as s } from '@/styles/shell';
 
 /** Grid of theme presets; each card is a mini preview (sidebar, hero, button). */
 export function ThemePicker() {

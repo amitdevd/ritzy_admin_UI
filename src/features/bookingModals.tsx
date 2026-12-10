@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Avatar, Button, CANCEL_REASONS, DataTable, Input, KeyValue, MapCanvas, Note, OtpInput, ReasonModal, Row,
   SendMessageModal, Stars, StatusPill,
@@ -8,7 +8,7 @@ import {
 import { overlay } from '@/components/ui/motion';
 import { name, phone } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/features/bookingModals.styles';
+import { bookingModals as styles } from '@/styles/features';
 
 export type BookingModal =
   | 'trip' | 'payment' | 'safety' | 'dropme' | 'images' | 'end' | 'cancel' | 'assign' | 'reserved' | 'ratings'

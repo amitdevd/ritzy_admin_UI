@@ -3,7 +3,7 @@ import { Text, View } from 'react-native';
 import { AppModal, Button, Card, CellAction, ConfirmModal, DataTable, Grid, Input, Page, PageHeader, Row, SuccessModal, Tabs } from '@/components/ui';
 import { range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/company/cms.styles';
+import { cms as styles } from '@/styles/company';
 
 const AUDIENCE = ['User', 'Driver'] as const;
 const PAGES = ['Privacy Policy', 'Terms of Use', 'About Us', 'FAQ', 'Contact Us', 'SOS'] as const;
@@ -66,7 +66,7 @@ export default function Cms() {
 
       {page === 'Contact Us' && (
         <Card style={styles.cmsCard2}>
-          <Input label="Email" defaultValue="support@ritzy.app" />
+          <Input label="Email" defaultValue="support@example.com" />
           <Input label="Phone Number" defaultValue="+91 120 4567 890" />
           <Button title="Save" onPress={save} />
         </Card>

@@ -2,10 +2,10 @@ import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Button, Card, CountUp, DateField, Float, Grid, Page, Row, SectionTitle, StatCard, webTransition } from '@/components/ui';
 import { colors, gradients } from '@/theme';
-import { styles as st } from '@/styles/panel/dashboard.styles';
+import { dashboard as st } from '@/styles/app';
 
 type Split = { title: string; total: number; active: number; scheduled?: number; completed: number; cancelled: number; pending: number };
 
@@ -58,7 +58,7 @@ export default function Dashboard() {
         <Float style={st.orb} distance={36} duration={6000} />
         <View style={st.dashboardFill}>
           <Text style={st.heroKicker}>WELCOME TO DASHBOARD</Text>
-          <Text style={st.heroTitle}>Good to see you. Here's Ritzy today.</Text>
+          <Text style={st.heroTitle}>Good to see you. Here's what's happening today.</Text>
           <Text style={st.heroSub}>Tap any stat to open its module. The time filter applies to Driver, Chauffeur and Bike ride booking stats.</Text>
         </View>
         <View style={st.filterCard}>

@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View, useWindowDimensions } from 'react-native';
 import { useRouter } from 'expo-router';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Avatar, Badge, Button, Card, DateField, Grid, Input, Note, Page, PageHeader, Row, SectionTitle, Select, SuccessModal, Tabs, Toggle,
 } from '@/components/ui';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/rides/create-booking.styles';
+import { createBooking as styles } from '@/styles/rides';
 
 const HOURS = ['2 Hrs', '3 Hrs', '4 Hrs', '5 Hrs', '6 Hrs', '8 Hrs', '10 Hrs', '12 Hrs'];
 const SERVICES = ['One Way', 'Round', 'Outstation'] as const;
@@ -80,7 +80,7 @@ export default function CreateBooking() {
         </View>
         <View style={[styles.createBookingBlock3, { width: width >= 1100 ? 380 : undefined }]}>
           <Card>
-            <SectionTitle title="Ritzy Secure" />
+            <SectionTitle title="Secure Ride" />
             <View style={styles.createBookingBlock4}>
               <Row style={styles.createBookingRow}>
                 <Row gap={8}>

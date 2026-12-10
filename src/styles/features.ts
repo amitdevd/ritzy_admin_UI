@@ -1,8 +1,9 @@
-/** Styles for features/bookingModals.tsx */
+/** Styles: Shared feature modals */
 import { StyleSheet } from 'react-native';
 import { colors, radius } from '@/theme';
 
-export const styles = StyleSheet.create({
+/* ---- features/bookingModals.tsx ---- */
+export const bookingModals = StyleSheet.create({
   assignListBlock: { gap: 12 },
   assignListMuted: { textAlign: 'center', color: colors.textMuted },
   assignListOption: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 10, borderRadius: radius.md, borderWidth: 1 },
@@ -36,4 +37,17 @@ export const styles = StyleSheet.create({
   bookingModalsLabel4: { fontWeight: '700', marginBottom: 8 },
   bookingModalsBox3: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: colors.brandSoft },
   bookingModalsLabel5: { color: colors.brandDeep, fontWeight: '600', fontSize: 12 },
+});
+
+/* ---- features/partners.tsx ---- */
+export const partners = StyleSheet.create({
+  partnerModalsBlock: { alignItems: 'center', marginBottom: 14 },
+  partnerModalsMuted: { marginTop: 14, color: colors.textMuted, fontSize: 12 },
+  partnerModalsRow: { marginBottom: 14 },
+  partnerModalsLabel: { fontWeight: '700' },
+  partnerModalsBlock2: { height: 12 },
+  partnerModalsBlock3: { gap: 18 },
+  partnerModalsRow2: { justifyContent: 'space-between' },
+  partnerModalsText: { fontSize: 15 },
+  partnerManagementMuted: { color: colors.textSubtle },
 });

@@ -1,5 +1,5 @@
 import type { ComponentProps } from 'react';
-import type { Ionicons } from '@expo/vector-icons';
+import type Ionicons from '@expo/vector-icons/Ionicons';
 
 export type IconName = ComponentProps<typeof Ionicons>['name'];
 
@@ -64,7 +64,7 @@ export const MENU: MenuSection[] = [
       { label: 'Sub Admin Mgmt', href: '/company/sub-admins' },
       { label: 'Penalty', href: '/company/penalty' },
       { label: 'Leaderboard', href: '/company/leaderboard' },
-      { label: 'Ritzy Coin', href: '/company/ritzy-coin' },
+      { label: 'Reward Coins', href: '/company/reward-coins' },
       { label: 'Service', href: '/company/services' },
       { label: 'Operational Area', href: '/company/operational-area' },
       { label: 'Promotional Banner', href: '/company/banners' },
@@ -82,5 +82,5 @@ export function findTitle(pathname: string): { title: string } {
     if (s.href === pathname) return { title: s.label };
     for (const i of s.items ?? []) if (i.href === pathname) return { title: i.label };
   }
-  return { title: 'Ritzy Admin' };
+  return { title: 'Admin Panel' };
 }

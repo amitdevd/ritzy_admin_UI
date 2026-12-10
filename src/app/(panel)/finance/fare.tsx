@@ -6,7 +6,7 @@ import {
 } from '@/components/ui';
 import { name, phone, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/finance/fare.styles';
+import { fare as styles } from '@/styles/finance';
 
 const TABS = ['Base Fare', 'Surge Pricing', 'Additional Charges'] as const;
 const SERVICES = ['One Way', 'Round', 'Outstation One Way', 'Outstation Round', 'Routine', 'Bike Taxi'];

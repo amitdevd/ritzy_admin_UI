@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Button, Card, Grid, Page, PageHeader, Row, SuccessModal, Tabs } from '@/components/ui';
 import { colors, gradients } from '@/theme';
-import { styles } from '@/styles/panel/company/home-settings.styles';
+import { homeSettings as styles } from '@/styles/company';
 
 const TABS = ['Driver Home Page Images', 'Bike Taxi Home Page Images', 'App Icon'] as const;
 const ICONS = ['Default', 'Diwali', 'Christmas', 'Holi', 'Rakhi', 'EID', 'New Year'];
@@ -37,9 +37,8 @@ export default function HomeSettings() {
               <Pressable key={n} onPress={() => setIcon(n)} style={[styles.homeSettingsOption, { borderColor: icon === n ? colors.brand : colors.border, backgroundColor: icon === n ? colors.brandTint : '#fff' }]}>
                 <Text style={styles.homeSettingsLabel2}>{n} Icon</Text>
                 <LinearGradient colors={gradients.brand} style={styles.homeSettingsGradient2}>
-                  <Text style={styles.homeSettingsTitle}>R</Text>
+                  <Ionicons name="car-sport" size={26} color="#fff" />
                 </LinearGradient>
-                <Text style={styles.homeSettingsTitle2}>RITZY</Text>
                 <Ionicons name={icon === n ? 'checkbox' : 'square-outline'} size={20} color={icon === n ? colors.brand : colors.textSubtle} />
               </Pressable>
             ))}

@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Button, Card, CellAction, Column, ConfirmModal, DataTable, DateField, FilterBar, Grid, Input, Page, PageHeader, Row,
   Select, StatusPill, SuccessModal, Toggle, exportCsv,
 } from '@/components/ui';
 import { customers, date, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/rides/coupons.styles';
+import { coupons as styles } from '@/styles/rides';
 
 const SERVICES = ['All', 'One Way', 'Round', 'Outstation', 'Routine', 'Bike Taxi'];
 const coupons = range(12).map((i) => ({

@@ -1,8 +1,9 @@
-/** Styles for app/(panel)/alerts/notifications.tsx */
+/** Styles: SOS & notification pages */
 import { StyleSheet } from 'react-native';
 import { colors, radius } from '@/theme';
 
-export const styles = StyleSheet.create({
+/* ---- app/(panel)/alerts/notifications.tsx ---- */
+export const notifications = StyleSheet.create({
   userListBox: { flex: 1, minWidth: 220, borderWidth: 1, borderColor: colors.border, borderRadius: radius.md, padding: 10, gap: 8 },
   userListLabel: { fontWeight: '700' },
   userListScroll: { maxHeight: 220 },
@@ -28,4 +29,14 @@ export const styles = StyleSheet.create({
   notificationsRow2: { flex: 1.4, alignItems: 'flex-start' },
   notificationsMuted3: { color: colors.textMuted, fontSize: 12, marginTop: 10 },
   notificationsRow3: { justifyContent: 'flex-end', marginTop: 14 },
+});
+
+/* ---- app/(panel)/alerts/sos.tsx ---- */
+export const sos = StyleSheet.create({
+  sosRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  sosMuted: { fontSize: 12, color: colors.textMuted },
+  sosBox: { padding: 12, borderRadius: radius.md, backgroundColor: colors.surfaceAlt, marginBottom: 8 },
+  sosLabel: { flex: 1, fontWeight: '600' },
+  sosMuted2: { color: colors.textMuted },
+  sosBlock: { height: 10 },
 });

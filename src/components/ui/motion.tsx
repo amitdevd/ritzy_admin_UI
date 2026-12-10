@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, Platform, StyleProp, Text, TextStyle, ViewStyle } from 'react-native';
-import { styles } from '@/styles/components/ui/motion.styles';
+import { motion as styles } from '@/styles/ui';
 
 /** Native driver on iOS/Android; the web build animates with JS. */
 export const ND = Platform.OS !== 'web';
@@ -78,6 +78,7 @@ export function CountUp({ value, style, duration = 900 }: { value: string | numb
   const m = str.match(/^(\D*?)([\d,]+(?:\.\d+)?)(.*)$/);
   const reduce = useReducedMotion();
   const target = m ? Number(m[2].replace(/,/g, '')) : 0;
+  const dec = m && m[2].includes('.') ? m[2].split('.')[1].length : 0;
   const [n, setN] = useState(m && !reduce ? 0 : target);
   const v = useRef(new Animated.Value(0)).current;
 
@@ -87,7 +88,7 @@ export function CountUp({ value, style, duration = 900 }: { value: string | numb
       return;
     }
     v.setValue(0);
-    const id = v.addListener(({ value: x }) => setN(Math.round(x * target)));
+    const id = v.addListener(({ value: x }) => setN(dec ? Number((x * target).toFixed(dec)) : Math.round(x * target)));
     const anim = Animated.timing(v, { toValue: 1, duration, easing: Easing.out(Easing.cubic), useNativeDriver: false });
     anim.start();
     return () => {
@@ -97,7 +98,7 @@ export function CountUp({ value, style, duration = 900 }: { value: string | numb
   }, [str, reduce]);
 
   if (!m) return <Text style={style}>{str}</Text>;
-  const grouped = m[2].includes(',') ? n.toLocaleString('en-IN') : String(n);
+  const grouped = dec ? n.toFixed(dec) : m[2].includes(',') ? n.toLocaleString('en-IN') : String(n);
   return (
     <Text style={style}>
       {m[1]}

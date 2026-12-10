@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Button, CellAction, Column, DataTable, FilterBar, Input, Note, Page, PageHeader, Row, StatCard, StatusPill, SuccessModal, exportCsv } from '@/components/ui';
 import { tickets } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/company/support.styles';
+import { support as styles } from '@/styles/company';
 
 type T = (typeof tickets)[number];
 

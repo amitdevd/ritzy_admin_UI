@@ -5,7 +5,7 @@ import {
 } from '@/components/ui';
 import { range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/company/operational-area.styles';
+import { operationalArea as styles } from '@/styles/company';
 
 const STATES = ['Uttar Pradesh', 'Delhi', 'Haryana', 'Rajasthan', 'Maharashtra'];
 const CITIES = ['Noida', 'Ghaziabad', 'Lucknow', 'Agra', 'Varanasi'];

@@ -27,7 +27,7 @@ export const customers = range(24).map((i) => ({
   lastLogin: `${date(i)} ${time(i)}`,
   wallet: 100 + (i % 5) * 50,
   cars: 1 + (i % 3),
-  ritzyPoints: 100 * ((i % 4) + 1),
+  rewardPoints: 100 * ((i % 4) + 1),
   savedLocations: 2 + (i % 4),
   trustedContacts: i % 4,
   status: pick(['Active', 'Active', 'Logged out', 'Deleted'], i),

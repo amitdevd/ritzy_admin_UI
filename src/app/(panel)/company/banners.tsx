@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Button, CellAction, ConfirmModal, DataTable, Input, Page, PageHeader, Row, SuccessModal, Tabs, Toggle, UploadBox } from '@/components/ui';
 import { range } from '@/data/mock';
 import { colors, gradients } from '@/theme';
-import { styles } from '@/styles/panel/company/banners.styles';
+import { banners as styles } from '@/styles/company';
 
 const TABS = ['Driver Service Banner', 'Taxi Service Banner'] as const;
 
@@ -22,7 +22,7 @@ export default function Banners() {
       <PageHeader title="Promotional Ads Banner" subtitle="Home page promotional banners in the user app." actions={<Button title="Add" icon="add" onPress={() => setForm(true)} />} />
       <Tabs tabs={TABS} value={tab} onChange={setTab} />
       <DataTable
-        data={range(5).map((i) => ({ i, title: ['Monsoon Rides', 'Airport Special', 'Weekend Getaway', 'Corporate Plan', 'Refer & Earn'][i], url: `https://ritzy.app/promo/${i + 1}` }))}
+        data={range(5).map((i) => ({ i, title: ['Monsoon Rides', 'Airport Special', 'Weekend Getaway', 'Corporate Plan', 'Refer & Earn'][i], url: `https://example.com/promo/${i + 1}` }))}
         columns={[
           ...(driver ? [{ key: 'title', title: 'Title', width: 180 }] : []),
           { key: 'url', title: 'URL', width: 220 },

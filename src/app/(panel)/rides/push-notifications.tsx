@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { Button, Card, Grid, Input, Note, Page, PageHeader, Row, SuccessModal } from '@/components/ui';
-import { styles } from '@/styles/panel/rides/push-notifications.styles';
+import { pushNotifications as styles } from '@/styles/rides';
 
 const ACTIONS = [
-  { name: 'Ride Reminder', content: 'Kaha jana hai aaj? Book your Ritzy ride now.' },
-  { name: 'Offer Alert', content: 'Flat ₹100 off on your next ride. Use code RITZY100.' },
+  { name: 'Ride Reminder', content: 'Kaha jana hai aaj? Book your ride now.' },
+  { name: 'Offer Alert', content: 'Flat ₹100 off on your next ride. Use code SAVE100.' },
   { name: 'Wallet Top-up', content: 'Add money to your wallet for one-tap payments.' },
   { name: 'Rate Your Ride', content: 'How was your last trip? Rate your driver.' },
 ];

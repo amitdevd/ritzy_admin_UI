@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { AuthCard, TextLink } from '@/components/shell/AuthCard';
 import { Button, Input } from '@/components/ui';
 import { useAuth } from '@/context/auth';
-import { styles } from '@/styles/auth/password.styles';
+import { password as styles } from '@/styles/auth';
 
 export default function AdminPassword() {
   const router = useRouter();

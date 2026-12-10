@@ -1,0 +1,13 @@
+# Netlify settings (used when deploying from Git; drag-and-drop uses dist/_redirects)
+[build]
+  command = "npm run build:web"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: let the app's router handle every URL (/dashboard, /login, …)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

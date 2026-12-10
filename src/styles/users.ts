@@ -1,8 +1,9 @@
-/** Styles for app/(panel)/users/chauffeurs.tsx */
+/** Styles: User management pages */
 import { StyleSheet } from 'react-native';
 import { colors, radius } from '@/theme';
 
-export const styles = StyleSheet.create({
+/* ---- app/(panel)/users/chauffeurs.tsx ---- */
+export const chauffeurs = StyleSheet.create({
   settingChipBox: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -29,4 +30,26 @@ export const styles = StyleSheet.create({
   dutyHoursTitle: { fontWeight: '800', color: colors.brandDeep },
   dutyHoursText: { marginTop: 4 },
   dutyHoursBlock: { gap: 12 },
+});
+
+/* ---- app/(panel)/users/customers.tsx ---- */
+export const customers = StyleSheet.create({
+  countEyeLabel: { fontWeight: '700' },
+  customersBlock: { gap: 14 },
+  customersButton: { alignSelf: 'flex-end' },
+  customersBox: { padding: 12, borderRadius: radius.md, backgroundColor: colors.surfaceAlt, marginBottom: 10 },
+  customersBox2: {
+    width: 44,
+    height: 44,
+    borderRadius: 12,
+    backgroundColor: colors.brandSoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  customersFill: { flex: 1 },
+  customersMuted: { color: colors.textMuted, fontSize: 12 },
+  customersLabel: { fontWeight: '600', color: colors.brandDeep },
+  customersRow: { paddingVertical: 14, borderBottomWidth: 1, borderBottomColor: colors.border },
+  customersText: { flex: 1, fontSize: 16 },
+  customersTitle: { fontSize: 18, fontWeight: '800' },
 });

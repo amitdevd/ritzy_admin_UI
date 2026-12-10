@@ -3,7 +3,7 @@ import { Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { AuthCard, TextLink } from '@/components/shell/AuthCard';
 import { Button, Input, Note, Tabs } from '@/components/ui';
-import { styles } from '@/styles/auth/login.styles';
+import { login as styles } from '@/styles/auth';
 
 const MODES = ['Admin Login', 'Sub Admin'] as const;
 

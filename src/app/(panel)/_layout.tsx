@@ -5,7 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Sidebar } from '@/components/shell/Sidebar';
 import { TopBar } from '@/components/shell/TopBar';
 import { useAuth } from '@/context/auth';
-import { styles } from '@/styles/panel/_layout.styles';
+import { panelLayout as styles } from '@/styles/app';
 
 export default function PanelLayout() {
   const { user } = useAuth();

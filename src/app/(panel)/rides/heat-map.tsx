@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { useRouter } from 'expo-router';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Avatar, Button, Card, FilterBar, Input, MapCanvas, MapPin, Page, PageHeader, Row, StatCard, StatusPill, Toggle } from '@/components/ui';
 import { name, phone, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/rides/heat-map.styles';
+import { heatMap as styles } from '@/styles/rides';
 
 const PINS: MapPin[] = [
   ...range(9).map((i) => ({ x: 10 + ((i * 37) % 80), y: 12 + ((i * 23) % 70), kind: 'online' as const })),

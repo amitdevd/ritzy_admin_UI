@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { AppModal, Avatar, Button, Card, Grid, Input, KeyValue, Page, PageHeader, Row, SuccessModal } from '@/components/ui';
 import { useAuth } from '@/context/auth';
 import { ThemePicker } from '@/components/shell/ThemePicker';
-import { styles } from '@/styles/panel/company/account.styles';
+import { account as styles } from '@/styles/company';
 
 export default function Account() {
   const router = useRouter();
@@ -27,7 +27,7 @@ export default function Account() {
             </View>
           </Row>
           <Input label="Name" defaultValue={user?.name} />
-          <Input label="Email I.D." defaultValue="admin@ritzy.app" />
+          <Input label="Email I.D." defaultValue="admin@example.com" />
           <Input label="Mobile Number" defaultValue="1234569874" />
           <Row gap={10}>
             <Button title="Save" onPress={() => setMsg('Profile saved!')} />

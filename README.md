@@ -1,6 +1,6 @@
-# Ritzy Admin Panel (React Native · Expo)
+# Admin Panel (React Native · Expo)
 
-An admin console for Ritzy (drivers, chauffeurs, bike taxis), built from the **Ritzy Admin Update v1.3** wireframes (221 screens).
+An admin console for a driver, chauffeur and bike-taxi service, with a public landing page at `/`. Built from the admin wireframes (v1.3, 221 screens).
 Six switchable colour themes (default **Aurora**); pick one from the palette icon in the top bar or in Account Settings.
 
 Runs on **web (primary), Android tablets and iPad** from one codebase.
@@ -29,7 +29,7 @@ src/
       rides/                # heat-map, bookings, bike-bookings, create-booking, coupons, push-notifications
       alerts/               # sos, notifications
       finance/              # revenue, payout, commission, fare
-      company/              # sub-admins, penalty, leaderboard, ritzy-coin, services, operational-area,
+      company/              # sub-admins, penalty, leaderboard, reward-coins, services, operational-area,
                             # banners, support, ratings, cms, home-settings, account
   components/ui/            # design system: Button, Input, Select, Toggle, Tabs, DataTable (+CSV export),
                             # AppModal / Success / Confirm / Reason / SendMessage modals, OtpInput, MapCanvas, Stepper…
@@ -46,6 +46,19 @@ src/
   theme/                    # theme presets, colors, gradients, radius, shadows
 assets/brand/               # logo.png, logo-light.png (white text for dark backgrounds)
 ```
+
+## Deploy to Netlify
+
+**Drag and drop (no account needed to start):**
+1. Build the website: `npm run build:web` → creates the `dist/` folder (already includes `_redirects`). Always use this command, not plain `expo export`: it also moves the icon fonts out of a `node_modules` folder, which Netlify refuses to upload.
+2. Open https://app.netlify.com/drop and drag the **`dist` folder** onto the page.
+3. To update later: rebuild and drag the new `dist` folder onto your site's **Deploys** page.
+
+**From GitHub (auto-deploy on every push):** push this project to GitHub, then in Netlify choose
+*Add new project → Import an existing project*. `netlify.toml` already sets the build command
+(`npm run build:web`), the publish folder (`dist`) and the single-page-app redirect.
+
+`public/_redirects` (`/* /index.html 200`) makes links like `/dashboard` work on refresh.
 
 ## Styles
 

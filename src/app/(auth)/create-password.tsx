@@ -3,7 +3,7 @@ import { Text } from 'react-native';
 import { useRouter } from 'expo-router';
 import { AuthCard } from '@/components/shell/AuthCard';
 import { Button, Input, SuccessModal } from '@/components/ui';
-import { styles } from '@/styles/auth/create-password.styles';
+import { createPassword as styles } from '@/styles/auth';
 
 export default function CreatePassword() {
   const router = useRouter();

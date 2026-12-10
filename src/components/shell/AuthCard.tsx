@@ -1,9 +1,9 @@
 import React from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { colors, gradients, shadow } from '@/theme';
-import { styles as s } from '@/styles/components/shell/AuthCard.styles';
+import { authCard as s } from '@/styles/shell';
 
 export function AuthCard({ title, subtitle, children, onBack }: { title: string; subtitle?: string; children: React.ReactNode; onBack?: () => void }) {
   return (

@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Badge, Button, Card, Column, DataTable, FilterBar, Input, Note, Page, PageHeader, Row, Stars, SuccessModal, Tabs, exportCsv } from '@/components/ui';
 import { name, phone, range, date } from '@/data/mock';
 import { colors, gradients } from '@/theme';
-import { styles } from '@/styles/panel/company/leaderboard.styles';
+import { leaderboard as styles } from '@/styles/company';
 
 const TABS = ['Maximum Earnings', 'Maximum Rides', 'Maximum Ratings'] as const;
 type Tab = (typeof TABS)[number];

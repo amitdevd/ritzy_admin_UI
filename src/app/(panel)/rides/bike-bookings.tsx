@@ -3,7 +3,7 @@ import { Text, View } from 'react-native';
 import { Button, CellAction, Column, DataTable, FilterBar, Page, PageHeader, Row, StatusPill, SuccessModal, Tabs, exportCsv } from '@/components/ui';
 import { BookingModal, BookingModals } from '@/features/bookingModals';
 import { bikeBookings } from '@/data/mock';
-import { styles } from '@/styles/panel/rides/bike-bookings.styles';
+import { bikeBookings as styles } from '@/styles/rides';
 
 type B = (typeof bikeBookings)[number];
 const TABS = ['Active', 'Schedule', 'Past'] as const;

@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Button, Card, CellAction, ConfirmModal, DataTable, Grid, Input, Page, PageHeader, Row, SectionTitle, StatusPill, SuccessModal,
   Tabs, Toggle, UploadBox,
 } from '@/components/ui';
 import { range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/company/ritzy-coin.styles';
+import { rewardCoins as styles } from '@/styles/company';
 
 const TABS = ['Customer', 'Driver'] as const;
 
@@ -25,7 +25,7 @@ function Field({ label, value, hint }: { label: string; value: string; hint?: st
   );
 }
 
-export default function RitzyCoin() {
+export default function RewardCoins() {
   const [tab, setTab] = useState<(typeof TABS)[number]>('Customer');
   const [enabled, setEnabled] = useState(true);
   const [brands, setBrands] = useState(false);
@@ -38,7 +38,7 @@ export default function RitzyCoin() {
   if (brands) {
     return (
       <Page>
-        <PageHeader title="Brand Coupons" subtitle="Partner coupons customers can buy with Ritzy coins." onBack={() => setBrands(false)} actions={<Button title="Add Brand Coupon" icon="add" onPress={() => setAdd(true)} />} />
+        <PageHeader title="Brand Coupons" subtitle="Partner coupons customers can buy with reward coins." onBack={() => setBrands(false)} actions={<Button title="Add Brand Coupon" icon="add" onPress={() => setAdd(true)} />} />
         <DataTable
           data={range(6).map((i) => ({ i, brand: ['Zomato', 'Myntra', 'BookMyShow', 'Swiggy', 'Nykaa', 'Ajio'][i], coins: 200, code: `DSDFV${i}`, offer: '10%', redeemed: 500 - i * 40 }))}
           columns={[
@@ -53,7 +53,7 @@ export default function RitzyCoin() {
           ]}
         />
         <AppModal visible={add} onClose={() => setAdd(false)} title="Add Brand Coupon" width={480}>
-          <View style={styles.ritzyCoinBlock}>
+          <View style={styles.rewardCoinsBlock}>
             <Input label="Brand Name" />
             <Input label="Coins Needed to Redeem" keyboardType="numeric" />
             <Input label="Offer Discount" />
@@ -70,13 +70,13 @@ export default function RitzyCoin() {
 
   return (
     <Page>
-      <PageHeader title="Refer & Earn Management" subtitle="Ritzy coin value, earning and redeem rules, and brand coupons." />
+      <PageHeader title="Refer & Earn Management" subtitle="Reward coin value, earning and redeem rules, and brand coupons." />
       <Tabs tabs={TABS} value={tab} onChange={setTab} />
-      <Card style={styles.ritzyCoinCard}>
-        <Row wrap style={styles.ritzyCoinRow}>
+      <Card style={styles.rewardCoinsCard}>
+        <Row wrap style={styles.rewardCoinsRow}>
           <View>
-            <Text style={styles.ritzyCoinTitle}>Manage Referral Program</Text>
-            <Text style={styles.ritzyCoinMuted}>Enable and manage a referral program for your {customer ? 'customers' : 'drivers'}</Text>
+            <Text style={styles.rewardCoinsTitle}>Manage Referral Program</Text>
+            <Text style={styles.rewardCoinsMuted}>Enable and manage a referral program for your {customer ? 'customers' : 'drivers'}</Text>
           </View>
           <Row gap={12}>
             <Toggle label={enabled ? 'Program Enabled' : 'Program Disabled'} value={enabled} onChange={setEnabled} />
@@ -84,10 +84,10 @@ export default function RitzyCoin() {
           </Row>
         </Row>
         <Grid min={340} gap={24}>
-          <View style={styles.ritzyCoinBlock2}>
+          <View style={styles.rewardCoinsBlock2}>
             <SectionTitle title="Earning Criteria" subtitle={customer ? 'How many coins customers earn on each booking' : undefined} />
             {customer && <Field label="Every Ride Earning" value="5 %" />}
-            <Text style={styles.ritzyCoinLabel}>Refer & Earn Earnings</Text>
+            <Text style={styles.rewardCoinsLabel}>Refer & Earn Earnings</Text>
             <Field label="Sender Gets" value={customer ? '100' : '₹500'} />
             <Field
               label="Receiver Gets"
@@ -96,7 +96,7 @@ export default function RitzyCoin() {
             />
           </View>
           {customer && (
-            <View style={styles.ritzyCoinBlock2}>
+            <View style={styles.rewardCoinsBlock2}>
               <SectionTitle title="Set Coin Value" />
               <Field label="1 Coin Value" value="₹10" />
               <SectionTitle title="Redeem Criteria" />

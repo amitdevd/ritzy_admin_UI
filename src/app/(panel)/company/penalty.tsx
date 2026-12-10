@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { Button, Card, Input, Page, PageHeader, Row, SectionTitle, SuccessModal, Tabs } from '@/components/ui';
-import { styles } from '@/styles/panel/company/penalty.styles';
+import { penalty as styles } from '@/styles/company';
 
 const TABS = ['Driver Penalty', 'Chauffeur Penalty'] as const;
 

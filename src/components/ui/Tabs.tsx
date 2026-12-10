@@ -3,7 +3,7 @@ import { Animated, LayoutRectangle, Pressable, ScrollView, StyleSheet, Text, Vie
 import { LinearGradient } from 'expo-linear-gradient';
 import { colors, gradients } from '@/theme';
 import { webTransition } from './motion';
-import { styles as s } from '@/styles/components/ui/Tabs.styles';
+import { tabs as s } from '@/styles/ui';
 
 /** Segmented tabs; the gradient pill slides to the active tab. */
 export function Tabs<T extends string>({

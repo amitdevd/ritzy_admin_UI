@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Ritzy Admin",
-    "slug": "ritzy-admin",
+    "name": "Admin Panel",
+    "slug": "admin-panel",
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
@@ -26,7 +26,7 @@
     "plugins": [
       "expo-router"
     ],
-    "scheme": "ritzyadmin",
+    "scheme": "adminpanel",
     "experiments": {
       "typedRoutes": false
     }

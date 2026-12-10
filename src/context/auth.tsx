@@ -9,7 +9,7 @@ interface AuthState {
   signOut: () => void;
 }
 
-const KEY = 'ritzy.admin.session';
+const KEY = 'admin.session';
 const Ctx = createContext<AuthState>({ user: null, signIn: () => {}, signOut: () => {} });
 
 // Web keeps the session across refreshes. On native, plug in expo-secure-store with your real token.

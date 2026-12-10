@@ -4,7 +4,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { AuthCard, TextLink } from '@/components/shell/AuthCard';
 import { Button, OtpInput } from '@/components/ui';
 import { useAuth } from '@/context/auth';
-import { styles } from '@/styles/auth/otp.styles';
+import { otp as styles } from '@/styles/auth';
 
 type Flow = 'admin-login' | 'subadmin-2fa' | 'reset';
 

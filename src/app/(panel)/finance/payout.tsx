@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Badge, Button, CellAction, Column, ConfirmModal, DataTable, FilterBar, Input, Note, Page, PageHeader, Row, SuccessModal, exportCsv } from '@/components/ui';
 import { date, partners, range, time, transactions } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/finance/payout.styles';
+import { payout as styles } from '@/styles/finance';
 
 const payouts = partners.slice(0, 20).map((p, i) => ({
   ...p,

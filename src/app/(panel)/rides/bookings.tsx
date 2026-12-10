@@ -6,7 +6,7 @@ import {
 import { BookingModal, BookingModals } from '@/features/bookingModals';
 import { bookings } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/rides/bookings.styles';
+import { bookings as styles } from '@/styles/rides';
 
 type B = (typeof bookings)[number];
 const TABS = ['Active', 'Schedule', 'Past'] as const;

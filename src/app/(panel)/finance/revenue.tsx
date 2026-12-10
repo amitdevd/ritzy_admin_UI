@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Badge, Button, Column, DataTable, FilterBar, Input, Page, PageHeader, Row, StatCard, StatusPill, SuccessModal, Tabs, exportCsv } from '@/components/ui';
 import { transactions } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/finance/revenue.styles';
+import { revenue as styles } from '@/styles/finance';
 
 type T = (typeof transactions)[number];
 const TABS = ['Online Booking Payments', 'Cash Booking', 'Wallet Transaction Payments', 'Cash Commission Payments'] as const;

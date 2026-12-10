@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { usePathname, useRouter } from 'expo-router';
 import { colors, gradients } from '@/theme';
 import { MENU } from '@/navigation/menu';
 import { FadeIn, Float, webTransition } from '@/components/ui/motion';
-import { styles as st } from '@/styles/components/shell/Sidebar.styles';
+import { sidebar as st } from '@/styles/shell';
 
 export function Sidebar({ collapsed, onNavigate }: { collapsed: boolean; onNavigate?: () => void }) {
   const pathname = usePathname();
@@ -32,12 +32,12 @@ export function Sidebar({ collapsed, onNavigate }: { collapsed: boolean; onNavig
       <View style={[st.brand, collapsed && st.sidebarBlock]}>
         {collapsed ? (
           <LinearGradient colors={gradients.brand} style={st.mono}>
-            <Text style={st.monoText}>R</Text>
+            <Ionicons name="car-sport" size={20} color="#fff" />
           </LinearGradient>
         ) : (
           <>
             <Image source={require('../../../assets/brand/logo-light.png')} style={st.logo} resizeMode="contain" accessibilityLabel="Andy Dev Design" />
-            <Text style={st.brandSub}>RITZY · ADMIN CONSOLE</Text>
+            <Text style={st.brandSub}>ADMIN CONSOLE</Text>
           </>
         )}
       </View>

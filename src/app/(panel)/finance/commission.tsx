@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { Button, Card, Input, Note, Page, PageHeader, Row, SuccessModal, Tabs } from '@/components/ui';
-import { styles } from '@/styles/panel/finance/commission.styles';
+import { commission as styles } from '@/styles/finance';
 
 const TABS = ['Driver', 'Chauffeur', 'Bike Taxi Rider'] as const;
 
@@ -28,7 +28,7 @@ export default function Commission() {
           <Button title={edit ? 'Cancel' : 'Edit'} variant="secondary" icon="pencil" onPress={() => setEdit(!edit)} />
         </Row>
         <View style={styles.commissionBox}>
-          <Text style={styles.commissionMuted}>On a ₹1,000 ride, Ritzy keeps</Text>
+          <Text style={styles.commissionMuted}>On a ₹1,000 ride, the platform keeps</Text>
           <Text style={styles.commissionTitle2}>₹{(Number(vals[tab] || 0) * 10).toLocaleString('en-IN')}</Text>
         </View>
         <Button title="Save" disabled={!edit} onPress={() => { setEdit(false); setMsg('Commission updated!'); }} />

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Modal, Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { usePathname, useRouter } from 'expo-router';
 import { colors, gradients, shadow } from '@/theme';
@@ -9,7 +9,7 @@ import { useAuth } from '@/context/auth';
 import { AppModal, Avatar, Badge, IconButton } from '@/components/ui';
 import { ThemePicker } from './ThemePicker';
 import { Pulse } from '@/components/ui/motion';
-import { styles as s } from '@/styles/components/shell/TopBar.styles';
+import { topBar as s } from '@/styles/shell';
 
 export function TopBar({ onMenu, compact }: { onMenu: () => void; compact: boolean }) {
   const pathname = usePathname();
@@ -24,7 +24,7 @@ export function TopBar({ onMenu, compact }: { onMenu: () => void; compact: boole
       <IconButton icon="menu" onPress={onMenu} color={colors.text} label="Toggle menu" />
       <View style={s.topBarFill}>
         <Text style={s.crumb} numberOfLines={1}>
-          Ritzy Admin <Text style={s.topBarMuted}>/</Text> <Text style={s.topBarText}>{title}</Text>
+          Admin <Text style={s.topBarMuted}>/</Text> <Text style={s.topBarText}>{title}</Text>
         </Text>
       </View>
       {!compact && (
@@ -67,6 +67,7 @@ export function TopBar({ onMenu, compact }: { onMenu: () => void; compact: boole
             </View>
             {[
               { icon: 'person-circle-outline', label: 'Account Settings', on: () => router.push('/company/account') },
+              { icon: 'globe-outline', label: 'Visit Website', on: () => router.push('/') },
               {
                 icon: 'log-out-outline',
                 label: 'Logout',

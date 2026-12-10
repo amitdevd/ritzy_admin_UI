@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Avatar, Button, CellAction, Column, DataTable, FilterBar, Grid, Input, KeyValue, Page, PageHeader, Row, Select,
   Stars, StatusPill, SuccessModal, Tabs, Toggle, exportCsv,
 } from '@/components/ui';
 import { customers, name, phone, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/users/customers.styles';
+import { customers as styles } from '@/styles/users';
 
 type Customer = (typeof customers)[number];
 type M = 'cars' | 'points' | 'locations' | 'contacts' | 'stats' | 'add' | null;
@@ -46,7 +46,7 @@ export default function Customers() {
     { key: 'lastLogin', title: 'Last Login', width: 150 },
     { key: 'wallet', title: 'Wallet Balance', width: 100, sortable: true, render: (r) => <Text>₹{r.wallet}</Text>, value: (r) => r.wallet },
     { key: 'cars', title: 'Added Cars', width: 90, render: countEye('cars', 'cars') },
-    { key: 'ritzyPoints', title: 'Ritzy Points', width: 100, render: countEye('points', 'ritzyPoints') },
+    { key: 'rewardPoints', title: 'Reward Points', width: 100, render: countEye('points', 'rewardPoints') },
     { key: 'savedLocations', title: 'Saved Locations', width: 100, render: countEye('locations', 'savedLocations') },
     { key: 'trustedContacts', title: 'Trusted Contacts', width: 100, render: countEye('contacts', 'trustedContacts') },
     { key: 'stats', title: 'View Stats', width: 80, align: 'center', render: (r) => <CellAction icon="stats-chart-outline" onPress={open('stats', r)} /> },
@@ -116,7 +116,7 @@ export default function Customers() {
         ))}
       </AppModal>
 
-      <AppModal visible={modal === 'points'} onClose={() => setModal(null)} title="Ritzy Points Stats" width={420}>
+      <AppModal visible={modal === 'points'} onClose={() => setModal(null)} title="Reward Points Stats" width={420}>
         {[['Earned', 2000, 'trending-up'], ['Redeemed', 1000, 'gift-outline'], ['Available', 1000, 'wallet-outline']].map(([k, v, ic]) => (
           <Row key={k as string} gap={14} style={styles.customersRow}>
             <Ionicons name={ic as any} size={22} color={colors.brand} />

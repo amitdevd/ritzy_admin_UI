@@ -199,7 +199,7 @@ export const THEMES: Preset[] = [
   },
   {
     id: 'magenta',
-    name: 'Ritzy Magenta',
+    name: 'Magenta',
     glowRgb: '211,40,100',
     brand: '#D32864',
     brandDeep: '#9E1B4A',
@@ -231,7 +231,7 @@ export const THEMES: Preset[] = [
 ];
 
 export const DEFAULT_THEME = 'aurora';
-const KEY = 'ritzy.admin.theme';
+const KEY = 'admin.theme';
 
 function readSaved(): string {
   if (Platform.OS !== 'web') return DEFAULT_THEME;

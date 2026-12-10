@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { Card, ConfirmModal, Grid, Page, PageHeader, Row, Toggle } from '@/components/ui';
-import { styles } from '@/styles/panel/company/services.styles';
+import { services as styles } from '@/styles/company';
 
 type Svc = { name: string; subs: string[] };
 const SERVICES: Svc[] = [

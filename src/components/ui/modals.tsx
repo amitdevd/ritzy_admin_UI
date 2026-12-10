@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Modal, Pressable, ScrollView, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { colors, gradients } from '@/theme';
 import { Button, Input, RadioGroup, Row } from './primitives';
 import { FadeIn, Pulse, overlay } from './motion';
-import { styles as s } from '@/styles/components/ui/modals.styles';
+import { modals as s } from '@/styles/ui';
 
 export function AppModal({
   visible,

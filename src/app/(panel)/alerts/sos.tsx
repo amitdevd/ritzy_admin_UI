@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Badge, Button, CellAction, Column, DataTable, FilterBar, KeyValue, MapCanvas, Note, Page, PageHeader, Row, StatCard, StatusPill, exportCsv } from '@/components/ui';
 import { BookingModal, BookingModals } from '@/features/bookingModals';
 import { name, phone, sosAlerts } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/alerts/sos.styles';
+import { sos as styles } from '@/styles/alerts';
 
 type S = (typeof sosAlerts)[number];
 type M = 'user' | 'driver' | 'contacts' | 'track' | null;

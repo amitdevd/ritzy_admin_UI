@@ -6,7 +6,7 @@ import {
 } from '@/components/ui';
 import { overlay } from '@/components/ui/motion';
 import { partners, date, range } from '@/data/mock';
-import { styles } from '@/styles/features/partners.styles';
+import { partners as styles } from '@/styles/features';
 
 export type Partner = (typeof partners)[number];
 export type PartnerKind = 'driver' | 'rider' | 'chauffeur';

@@ -1,12 +1,12 @@
 import React, { useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { colors, gradients } from '@/theme';
 import type { IconName } from '@/navigation/menu';
 import { Button, DateField, Input, Row, Select } from './primitives';
 import { CountUp, FadeIn, Pulse, isOverlay, webTransition } from './motion';
-import { styles as s } from '@/styles/components/ui/widgets.styles';
+import { widgets as s } from '@/styles/ui';
 
 /* ------------------------------ Page scaffolding ---------------------------- */
 

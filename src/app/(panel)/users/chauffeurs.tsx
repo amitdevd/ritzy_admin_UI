@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {
   AppModal, Avatar, Button, CellAction, Column, ConfirmModal, DataTable, DateField, FilterBar, Grid, Input, Note, OtpInput,
   Page, PageHeader, Row, Stars, Stepper, SuccessModal, Tabs, Toggle, UploadBox, exportCsv,
@@ -9,7 +9,7 @@ import { overlay } from '@/components/ui/motion';
 import { Partner, PartnerModal, PartnerModals } from '@/features/partners';
 import { partners, date, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/users/chauffeurs.styles';
+import { chauffeurs as styles } from '@/styles/users';
 
 const TABS = ['Admin Chauffeurs', 'Admin Bike Riders'] as const;
 
@@ -39,7 +39,7 @@ function CreateWizard({ visible, bike, onClose, onDone }: { visible: boolean; bi
   };
 
   return (
-    <AppModal visible={visible} onClose={close} title={otp ? 'OTP Verification' : `Create Ritzy ${bike ? 'bike rider' : 'chauffeur'} account in 3 steps`} width={760}>
+    <AppModal visible={visible} onClose={close} title={otp ? 'OTP Verification' : `Create ${bike ? 'bike rider' : 'chauffeur'} account in 3 steps`} width={760}>
       {otp ? (
         <View style={styles.createWizardBlock}>
           <Text style={styles.createWizardMuted}>A 6-digit OTP has been sent to the registered mobile number / email id.</Text>

@@ -1,9 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { Platform, Pressable, ScrollView, Share, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { colors } from '@/theme';
 import { FadeIn } from './motion';
-import { styles as s } from '@/styles/components/ui/DataTable.styles';
+import { dataTable as s } from '@/styles/ui';
 
 export interface Column<T> {
   key: string;

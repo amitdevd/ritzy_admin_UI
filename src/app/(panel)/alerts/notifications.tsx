@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { AppModal, Button, Card, Checkbox, Input, Note, Page, PageHeader, Row, Select, SuccessModal, Tabs } from '@/components/ui';
 import { name, range } from '@/data/mock';
 import { colors } from '@/theme';
-import { styles } from '@/styles/panel/alerts/notifications.styles';
+import { notifications as styles } from '@/styles/alerts';
 
 const TABS = ['Received Notification', 'Sent Notification'] as const;
 const LOREM = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.';

@@ -13,12 +13,12 @@ import {
   View,
   ViewStyle,
 } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { colors, gradients, shadow } from '@/theme';
 import type { IconName } from '@/navigation/menu';
 import { FadeIn, ND, webTransition } from './motion';
-import { styles } from '@/styles/components/ui/primitives.styles';
+import { primitives as styles } from '@/styles/ui';
 export { styles };
 
 /* ---------------------------------- Button --------------------------------- */
